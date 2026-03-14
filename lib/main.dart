@@ -13,6 +13,17 @@ import 'widgets/glassmorphism_container.dart';
 import 'widgets/glassmorphism_list_tile.dart';
 import 'widgets/glassmorphism_card.dart';
 
+/// Entry point for the Theme Extension Demo application.
+///
+/// This application demonstrates advanced Flutter theming techniques including:
+/// - Custom ThemeExtension for centralized design tokens
+/// - Runtime theme switching with smooth animations
+/// - Glassmorphism effects with water-like blur distortion
+/// - Provider-based state management for theme control
+/// - Comprehensive widget library with consistent theming
+///
+/// The app showcases both light and dark themes with enhanced glassmorphism
+/// effects that create realistic water surface distortions.
 void main() {
   runApp(
     ChangeNotifierProvider(
@@ -22,6 +33,12 @@ void main() {
   );
 }
 
+/// Root widget of the application that manages theme state.
+///
+/// This widget uses Provider to manage theme state globally and provides
+/// smooth theme transitions between light and dark modes. It combines
+/// Material Design themes with custom theme extensions for comprehensive
+/// design system support.
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
@@ -41,6 +58,17 @@ class MyApp extends StatelessWidget {
   }
 }
 
+/// Main demo page showcasing all themed components and glassmorphism effects.
+///
+/// This page demonstrates:
+/// - Runtime theme switching with animated transitions
+/// - Various glassmorphism widgets with water-like blur effects
+/// - Consistent spacing, colors, and typography from theme extension
+/// - Interactive components that respond to theme changes
+/// - Gradient backgrounds with decorative elements for blur demonstration
+///
+/// The page includes a comprehensive showcase of all available themed widgets
+/// arranged in a scrollable layout with proper visual hierarchy.
 class ThemeDemoPage extends StatefulWidget {
   const ThemeDemoPage({super.key});
 
