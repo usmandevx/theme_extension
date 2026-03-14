@@ -7,8 +7,9 @@ A scalable Flutter theming architecture using ThemeExtension to centralize all c
 - **Custom ThemeExtension**: Defines additional theme properties including colors, surfaces, blur intensity, elevations, border radius, and spacing.
 - **Light and Dark Theme Support**: Separate theme configurations for light and dark modes with glass/blur-style surfaces.
 - **Runtime Theme Switching**: Theme controller allows switching between light and dark modes at runtime.
+- **Glassmorphism Effects**: Multiple glassmorphism implementations using both custom BackdropFilter and the glassmorphism package.
 - **Modular Components**: UI components automatically adapt to theme changes by consuming ThemeExtension properties.
-- **Glass/Blur Effects**: BackdropFilter-based glass cards with configurable blur intensity.
+- **Comprehensive Widget Library**: 9 different themed components demonstrating various glassmorphism techniques.
 
 ## Architecture
 
@@ -30,9 +31,14 @@ Manages theme mode state using Provider pattern, allowing runtime switching.
 
 ### Themed Components
 - **GlassCard**: Card with backdrop blur effect using theme extension properties
+- **GlassmorphismCard**: Card with glassmorphism package effects
 - **ThemedButton**: Button styled with theme colors and spacing
+- **GlassmorphismButton**: Button with glassmorphism effects
 - **ThemedTextField**: Text field with theme-based styling
 - **ThemedCard**: Card with theme elevation and colors
+- **GlassmorphismDialog**: Dialog with glassmorphism effects
+- **GlassmorphismContainer**: Flexible container with glassmorphism
+- **GlassmorphismListTile**: List tile with glassmorphism styling
 
 ## Usage
 
@@ -47,13 +53,39 @@ GlassCard(
   child: Text('Content'),
 ),
 
+GlassmorphismCard(
+  child: Text('Glassmorphism Content'),
+),
+
 ThemedButton(
   text: 'Click me',
   onPressed: () {},
 ),
 
+GlassmorphismButton(
+  text: 'Glass Button',
+  icon: Icons.star,
+  onPressed: () {},
+),
+
 ThemedTextField(
   labelText: 'Input',
+),
+
+GlassmorphismDialog(
+  title: 'Dialog Title',
+  content: 'Dialog content',
+),
+
+GlassmorphismContainer(
+  child: Text('Container content'),
+),
+
+GlassmorphismListTile(
+  title: 'List Item',
+  subtitle: 'Description',
+  leading: Icon(Icons.settings),
+  onTap: () {},
 ),
 ```
 

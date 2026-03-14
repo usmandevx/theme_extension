@@ -18,8 +18,10 @@ class AppThemes {
     onSecondaryColor: const Color(0xFF000000),
     onSurfaceColor: const Color(0xFF000000),
     onBackgroundColor: const Color(0xFF000000),
-    blurSigma: 10.0,
-    glassOpacity: 0.8,
+    blurSigma: 15.0, // Higher for water-like effect
+    blurSigmaX: 18.0, // Different X blur for water distortion
+    blurSigmaY: 12.0, // Different Y blur for water distortion
+    glassOpacity: 0.7,
     lowElevation: 2.0,
     mediumElevation: 4.0,
     highElevation: 8.0,
@@ -48,8 +50,10 @@ class AppThemes {
     onSecondaryColor: const Color(0xFF000000),
     onSurfaceColor: const Color(0xFFFFFFFF),
     onBackgroundColor: const Color(0xFFFFFFFF),
-    blurSigma: 15.0,
-    glassOpacity: 0.6,
+    blurSigma: 18.0, // Even higher for dark theme water effect
+    blurSigmaX: 22.0, // More pronounced X blur for dark theme
+    blurSigmaY: 14.0, // Different Y blur for water distortion
+    glassOpacity: 0.5,
     lowElevation: 2.0,
     mediumElevation: 4.0,
     highElevation: 8.0,

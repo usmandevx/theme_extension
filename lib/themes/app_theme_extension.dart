@@ -24,8 +24,10 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
   final Color onSurfaceColor;
   final Color onBackgroundColor;
 
-  // Blur and glass effect
+  // Blur and glass effect (water-like)
   final double blurSigma;
+  final double blurSigmaX;
+  final double blurSigmaY;
   final double glassOpacity;
 
   // Elevations
@@ -61,6 +63,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     required this.onSurfaceColor,
     required this.onBackgroundColor,
     required this.blurSigma,
+    required this.blurSigmaX,
+    required this.blurSigmaY,
     required this.glassOpacity,
     required this.lowElevation,
     required this.mediumElevation,
@@ -92,6 +96,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     Color? onSurfaceColor,
     Color? onBackgroundColor,
     double? blurSigma,
+    double? blurSigmaX,
+    double? blurSigmaY,
     double? glassOpacity,
     double? lowElevation,
     double? mediumElevation,
@@ -121,6 +127,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       onSurfaceColor: onSurfaceColor ?? this.onSurfaceColor,
       onBackgroundColor: onBackgroundColor ?? this.onBackgroundColor,
       blurSigma: blurSigma ?? this.blurSigma,
+      blurSigmaX: blurSigmaX ?? this.blurSigmaX,
+      blurSigmaY: blurSigmaY ?? this.blurSigmaY,
       glassOpacity: glassOpacity ?? this.glassOpacity,
       lowElevation: lowElevation ?? this.lowElevation,
       mediumElevation: mediumElevation ?? this.mediumElevation,
@@ -176,6 +184,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
         t,
       )!,
       blurSigma: lerpDouble(blurSigma, other.blurSigma, t)!,
+      blurSigmaX: lerpDouble(blurSigmaX, other.blurSigmaX, t)!,
+      blurSigmaY: lerpDouble(blurSigmaY, other.blurSigmaY, t)!,
       glassOpacity: lerpDouble(glassOpacity, other.glassOpacity, t)!,
       lowElevation: lerpDouble(lowElevation, other.lowElevation, t)!,
       mediumElevation: lerpDouble(mediumElevation, other.mediumElevation, t)!,
